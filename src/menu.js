@@ -7,7 +7,8 @@ const MENU = {
   YELLOW: 50,
   PINK: 80,
   PURPLE: 90,
-  ORANGE: 120
+  ORANGE: 120,
+  SKYBLUE: 60
 };
 
 module.exports = MENU;
